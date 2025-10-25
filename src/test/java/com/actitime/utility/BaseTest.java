@@ -32,12 +32,10 @@ public class BaseTest implements AutoConstant
 	{
 		if(browser.equalsIgnoreCase("chrome"))
 		{
-			//WebDriverManager.chromedriver().setup();
 			driver=new ChromeDriver();
 		}
 		else if(browser.equalsIgnoreCase("edge"))
 		{
-			//WebDriverManager.edgedriver().setup();
 			driver=new EdgeDriver();
 		}
 		else if(browser.equalsIgnoreCase("firefox"))
